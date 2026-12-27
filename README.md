@@ -4,7 +4,7 @@ Proyek UAP Machine Learning, Laboratorium Informatika, Universitas Muhammadiyah 
 
 Judul lengkap: *Deep Learning-Based Airline Passenger Satisfaction Prediction Using Feedforward Neural Network and XGBoost with SHAP Explainability*
 
-Live Demo : 
+Live Demo : https://airline-passenger-satisfaction-dl-ft9bcmapprddhayasrgzeqo.streamlit.app/
 
 ## 1. Deskripsi Proyek
 
@@ -80,3 +80,4 @@ app.py       dashboard Streamlit
 
 ## 5. Live Demo
 
+https://airline-passenger-satisfaction-dl-ft9bcmapprddhayasrgzeqo.streamlit.app/
