@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC
+FNN,0.9454,0.9603,0.9121,0.9356,0.9891
+XGBoost (baseline),0.9637,0.9722,0.9433,0.9575,0.9952
+XGBoost (tuned),0.9649,0.9747,0.9438,0.959,0.9954
